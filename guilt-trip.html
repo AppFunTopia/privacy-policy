@@ -1,85 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Guilt Trip — Privacy Policy</title>
-    <style>
-        body { font-family: -apple-system, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #333; }
-        h1 { font-size: 1.5em; }
-        h2 { font-size: 1.15em; margin-top: 1.5em; }
-        p { margin: 0.75em 0; }
-        ul { margin: 0.5em 0; padding-left: 1.5em; }
-        li { margin: 0.25em 0; }
-        table { border-collapse: collapse; width: 100%; margin: 0.75em 0; font-size: 0.95em; }
-        th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #eee; vertical-align: top; }
-        th { color: #555; }
-        .date { color: #888; font-size: 0.9em; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guilt Trip — Privacy Policy</title>
+<style>
+body { font-family: -apple-system, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 20px;
+  line-height: 1.6; color: #333; }
+h1 { font-size: 1.5em; } h2 { font-size: 1.15em; margin-top: 1.5em; } p { margin: 0.75em 0; }
+ul { margin: 0.5em 0; padding-left: 1.5em; } li { margin: 0.25em 0; }
+table { border-collapse: collapse; width: 100%; margin: 0.75em 0; font-size: 0.95em; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #eee; vertical-align: top; } th { color: #555; }
+hr { border: 0; border-top: 1px solid #eee; margin: 1.5em 0; }
+</style>
 </head>
 <body>
-    <h1>Guilt Trip — Privacy Policy</h1>
-    <p class="date">Effective date: July 19, 2026 · Last updated: November 22, 2026</p>
-
-    <h2>Overview</h2>
-    <p>Guilt Trip is an Android digital-wellbeing app that helps you interrupt your own doomscrolling with a persona overlay. Your privacy is important to us. This policy explains what data the app does and does not handle.</p>
-
-    <h2>Data we collect</h2>
-    <p><strong>None.</strong> Guilt Trip does not collect, store, transmit, sell, or share any personally identifiable information. The only way anything leaves the app is if you share your verdict card yourself (see below). There is no user account, no login, no cloud sync, and no telemetry. The app does not communicate with any server.</p>
-
-    <h2>What the app reads on your device</h2>
-    <p>To do its job, Guilt Trip reads one type of information from Android, entirely on your device: <strong>foreground-app events</strong>. Android's <code>UsageStatsManager</code> API tells Guilt Trip which social-media app is currently on top of your screen, and when you opened it — the same information the built-in Android Digital Wellbeing feature uses.</p>
-    <p>Specifically, we only see:</p>
-    <ul>
-        <li>The package name of the currently-foreground app (for example, <code>com.instagram.android</code>)</li>
-        <li>The timestamp of when you opened it</li>
-    </ul>
-    <p>We only look at the 15 social-media packages the app explicitly monitors: Instagram, YouTube, TikTok (three regional variants), Facebook, Facebook Lite, X (formerly Twitter), Snapchat, Reddit, Pinterest, Threads, ShareChat, Moj, and Chingari. We do not see, and cannot see, anything you do inside those apps.</p>
-    <p>Besides those, the app may check for a short, fixed list of phone makers' own settings apps (for example Xiaomi's Security app or Samsung's Device Care), only so its setup screen can open the right battery settings page for your phone. The result is never stored or sent anywhere.</p>
-    <p>This data is processed in memory for a fraction of a second per check, never written to disk in raw form, and never transmitted anywhere. Google Play's Data Safety framework classifies this as <em>App activity → App interactions → Processed ephemerally</em>.</p>
-
-    <h2>Local storage</h2>
-    <p>The app stores two kinds of information, <strong>only on your device</strong>:</p>
-    <ul>
-        <li><strong>Your settings</strong> (Android's DataStore): which of the 15 monitored apps you have enabled, the per-app time budget you have set, whether the master switch is on or off, whether you have completed onboarding, your chosen theme and persona, the optional goal you typed (if any), the weekly case: which days the app was watching, when the current week started, and a summary of your last verdict (the verdict, the week's counts, your most-opened monitored app and your most-picked excuse), and the timestamp of the app's most recent internal heartbeat.</li>
-        <li><strong>Your guilt-trip history</strong> (an on-device database): each time the app shows you a popup, and whether you closed the app or snoozed, it records the time, the date and hour, and which monitored app it was for. This powers your daily count, the 7-day chart, your stats, streaks and "weakest hour". It contains nothing about what you did inside those apps. When you talk back to the judge, it also records which of the six preset excuses you picked (for example "just one more"); you never type anything there.</li>
-    </ul>
-    <p>Neither ever leaves your device. The history is kept until you uninstall the app or clear its data (Android Settings → Apps → Guilt Trip → Storage → Clear data); both remove everything the app has stored.</p>
-
-    <h2>Sharing or saving your verdict card</h2>
-    <p>Once a week the app gives you a verdict and shows it on a card. The card is made on your device and shows your verdict, your guilt-trip counts for the week, the monitored app you opened most and the excuse you picked most. Nothing is shared unless you tap a button:</p>
-    <ul>
-        <li><strong>Share the verdict</strong> opens Android's own share sheet. You pick the app and the person; the card image goes only there. We never see it and never choose a target for you.</li>
-        <li><strong>Save image</strong> saves the card to your phone's Pictures/Guilt Trip folder through Android's media store. No storage permission is needed for this.</li>
-    </ul>
-    <p>You can make the card in two sizes: a post (4:5) or a Status / Story (9:16). The card shows a QR code, and the share message includes a link; both lead to Guilt Trip on Google Play. The link only names which judge was on the card (for example <code>utm_campaign=nani</code>) and carries nothing about you or your device. If someone installs the app from it, Google Play may show us an anonymous count of installs per link; the app itself makes no network request.</p>
-
-    <h2>Permissions the app uses and why</h2>
-    <table>
-        <tr><th>Permission</th><th>Why the app uses it</th></tr>
-        <tr><td>Usage access</td><td>To detect when you open a monitored social-media app so a timer can start.</td></tr>
-        <tr><td>Display over other apps</td><td>To show the persona overlay on top of the monitored app when your time budget is exceeded.</td></tr>
-        <tr><td>Notifications</td><td>For the persistent "Guilt Trip is on" notification while running, a once-a-week "The verdict is in" notification, and as a fallback interruption if you have revoked the overlay permission.</td></tr>
-        <tr><td>Foreground service (specialUse)</td><td>To keep the app watching for foreground-app changes in real time.</td></tr>
-        <tr><td>Full-screen intent</td><td>Only used as a fallback for the overlay when you have revoked overlay permission.</td></tr>
-        <tr><td>Run at startup</td><td>To turn monitoring back on after your phone restarts, only if you left Guilt Trip switched on.</td></tr>
-        <tr><td>Ignore battery optimizations</td><td>Optional. Only requested when you actively tap "Let Guilt Trip run in the background" on the in-app "Make reliable" screen, which appears only after the app detects that your device has put it to sleep. Never requested during onboarding.</td></tr>
-    </table>
-    <p>The app does <em>not</em> request the <code>QUERY_ALL_PACKAGES</code> permission (we cannot scan your full app list), the <code>BIND_ACCESSIBILITY_SERVICE</code> permission (we do not use Android accessibility APIs), or any permission for location, contacts, camera, microphone, calendar, or storage.</p>
-
-    <h2>Third-party services</h2>
-    <p>Guilt Trip does not integrate any third-party SDKs. There are no advertising networks, analytics providers, crash reporters, cloud services, or payment processors in this version of the app.</p>
-
-    <h2>Children's privacy</h2>
-    <p>Guilt Trip is intended for users 18 years and older. The app does not knowingly collect information from anyone, including children under 13, because it does not collect information from anyone at all.</p>
-
-    <h2>Data retention and deletion</h2>
-    <p>Because we do not collect any data, there is nothing for us to retain and nothing for us to delete on our servers — we do not operate any servers. The configuration the app stores on your device remains until you uninstall the app or clear its data through Android's Settings.</p>
-
-    <h2>Changes to this policy</h2>
-    <p>If we materially change how the app handles data — for example, if a future version adds any kind of network functionality or third-party integration — this policy will be updated before those features are released, and the "Effective date" above will change.</p>
-
-    <h2>Contact</h2>
-    <p>If you have questions about this policy, contact us at: <strong>appfuntopia@gmail.com</strong></p>
+<h1>Privacy Policy — Guilt Trip</h1>
+<p><strong>Effective date:</strong> July 19, 2026</p>
+<p><strong>Last updated:</strong> December 14, 2026 (version 1.5: optional usage stats and crash reports through Google Firebase, with a choice for every user; web browsers and messengers can be watched; you can add other apps you use; the verdict can be shared as a short video; you can send a judge to a friend)</p>
+<p>Guilt Trip ("the app", "we", "us") is a digital-wellbeing Android app that helps you interrupt your own doomscrolling with a persona overlay. This policy explains what data we handle, how, and — mostly — what we deliberately don't do.</p>
+<hr>
+<h2>1. What data we collect</h2>
+<p><strong>Your apps, times and excuses never leave your phone.</strong> Everything Guilt Trip knows about your habits (which apps you watch, how long you spend in them, your guilt-trip history, your goal and the excuses you pick) stays on your device (sections 2 and 3).</p>
+<p>The only data that leaves the app is <strong>optional usage statistics and crash reports</strong>, sent to <strong>Google Firebase</strong> (Google Analytics for Firebase and Firebase Crashlytics), and only if your choice allows it (section 5):</p>
+<ul><li><strong>Usage events:</strong> which screens and steps you reach (for example "setup: pick your judge", "setup finished"), when a judge popup is shown and whether you close the app or snooze, that you gave an excuse (never which one), and that you shared or saved a verdict card, or sent a judge to a friend (never the card, the name you typed or who you sent it to)</li><li><strong>Crash reports:</strong> when the app crashes, the technical details of the crash (stack trace and app state)</li><li><strong>Device and app details</strong> Firebase adds to every report: phone make and model, Android version, app version, language, and the country or region, which Google derives from a masked version of your IP address</li><li><strong>A random app ID</strong> that Firebase creates for this installation of the app, so it can count users and tell a returning user from a new one. It is not your phone's advertising ID or any hardware ID, and it is never linked to your name, email or account (Guilt Trip has no accounts)</li></ul>
+<p>We never send, and Firebase never receives from us:</p>
+<ul><li>The names of the apps you use or watch, how long you use them, or your time budgets</li><li>Your guilt-trip history, your goal text, or which excuses you pick</li><li>The contents of any app you use: messages, photos, videos, posts, DMs, likes, or anything you scroll, type or see</li><li>Your name, email, phone number or contacts, or your precise location</li><li>Your advertising ID (the app removes the advertising-ID permission and turns off ad-ID collection), IMEI, MAC address or Android ID</li><li>Any list of the apps on your device or the apps you use. To let you pick apps to watch, the app reads on your phone which apps you used in the last 30 days (section 2); that list is never stored or sent. Besides that, it can check only its built-in apps and a short, fixed list of phone makers' own settings apps (for example Xiaomi's Security app or Samsung's Device Care), so its setup screen can open the right battery settings page; that result is never stored or sent</li></ul>
+<hr>
+<h2>2. What data the app reads on-device</h2>
+<p>To do its job, Guilt Trip reads usage information from Android's <code>UsageStatsManager</code> API, entirely on your device. This is the same information Android's own Digital Wellbeing feature uses, and the app can read it only after you grant "Usage access" in Android's Settings.</p>
+<p><strong>Foreground-app events, while the app is watching.</strong> Every few seconds, Android tells Guilt Trip which app is on top of your screen and when you opened it, so the timer for a watched app can run.</p>
+<ul><li>We only see the <em>package name</em> (for example, <code>com.instagram.android</code>) and the <em>timestamp</em> of when you opened it</li><li>The timer only acts on the apps you chose to watch: built-in social-media apps (Instagram, YouTube, TikTok and its regional variants, Facebook, Facebook Lite, X, Snapchat, Reddit, Pinterest, Threads, ShareChat, Moj, Chingari), messengers (WhatsApp, WhatsApp Business, Telegram), web browsers (Chrome, Samsung Internet, Firefox, Edge, Opera, Brave and some phone makers' own browsers), and any other app you added yourself. In a browser we see only that the browser is open, never which website</li><li>We do not see, and cannot see, anything you do <em>inside</em> those apps</li></ul>
+<p><strong>Your app usage over the last 30 days, while you pick apps.</strong> When you open the app list in setup or in Settings, the app asks Android how long you used each app in the last 30 days, so it can show the apps you actually use first and let you add one that is not built in. It reads each app's package name and total time on screen, and the app's name and icon from Android to show them in the list.</p>
+<p>This data is:</p>
+<ul><li>Processed in memory on your phone, only while the check or the app list runs</li><li>Never written to disk in raw form; only the apps you choose to watch are saved (section 3)</li><li>Never transmitted anywhere</li><li>Never combined with any other information about you</li></ul>
+<p>Because it never leaves your phone, this on-device use is not "collected" data in Google Play's Data Safety sense. (The optional usage events in section 1 are collected; they are declared there as App activity → App interactions.)</p>
+<hr>
+<h2>3. What data the app stores on your device</h2>
+<p>The app stores two kinds of information, <strong>only on your device</strong>.</p>
+<p><strong>Your settings</strong> (Android's DataStore):</p>
+<ul><li>Which apps you watch: the built-in ones you switched on, and the package name of any other app you added</li><li>The per-app time budget you have set</li><li>Whether the master switch is on or off</li><li>Whether you have completed onboarding</li><li>Your chosen theme and persona</li><li>The optional goal you typed, if any</li><li>The weekly case: which days the app was watching, when the current week started, and a summary of your last verdict (the verdict, the week's counts, your most-opened monitored app and your most-picked excuse)</li><li>Your usage-stats choice (accepted, rejected or not answered yet) and whether you have seen the privacy question</li><li>The timestamp of the app's most recent "I'm still alive" heartbeat (used to detect if Android put the app to sleep)</li></ul>
+<p><strong>Your guilt-trip history</strong> (an on-device database): each time the app shows you a popup, and whether you closed the app or snoozed, it records the time, the date and hour, and which monitored app it was for. This history powers your daily count, the 7-day chart, your stats, streaks, "weakest hour" and the weekly verdict. It contains nothing about what you did inside those apps. When you talk back to the judge, it also records which of the six preset excuses you picked (for example "just one more"); you never type anything there.</p>
+<p>Neither your settings nor your history ever leaves your device; only the usage events described in section 1 do, and only with your choice. The history is kept until you uninstall the app or clear its data (Android Settings → Apps → Guilt Trip → Storage → Clear data); both remove everything the app has stored.</p>
+<hr>
+<h2>3a. Sharing your verdict card or sending a judge</h2>
+<p>Once a week the app gives you a verdict and shows it on a card. The card is made on your device and shows your verdict, your guilt-trip counts for the week, the monitored app you opened most and the excuse you picked most. Nothing is shared unless you tap a button:</p>
+<ul><li><strong>Share the verdict</strong> makes a short video of the card (about 4 seconds, no sound) on your phone, or an image if your phone cannot make the video, and opens Android's own share sheet. You pick the app and the person; the file goes only there. We never see it and never choose a target for you.</li><li><strong>Save image</strong> saves the card to your phone's Pictures/Guilt Trip folder through Android's media store. No storage permission is needed for this.</li></ul>
+<p><strong>Send a judge to a friend</strong> (on the Home screen) makes a "summons" image on your phone with the judge, a line, and the name you typed for your friend, and opens the same share sheet. The name is used only to draw that image; it is not stored or sent to us.</p>
+<p>You can make the card in two sizes: a post (4:5) or a Status / Story (9:16). The card shows a QR code, and the share message includes a link; both lead to Guilt Trip on Google Play. The link only names which judge was on the card (for example <code>utm_campaign=nani</code>) and carries nothing about you or your device. If someone installs the app from it, Google Play may show us an anonymous count of installs per link; the app itself makes no network request.</p>
+<hr>
+<h2>4. Permissions the app uses and why</h2>
+<p>Guilt Trip asks for the following Android permissions. Each is used only for the purpose stated.</p>
+<table><tr><th>Permission</th><th>Why the app uses it</th></tr><tr><td>Usage access (<code>PACKAGE_USAGE_STATS</code>)</td><td>To detect when you open a monitored social-media app so a timer can start.</td></tr><tr><td>Display over other apps (<code>SYSTEM_ALERT_WINDOW</code>)</td><td>To show the persona overlay on top of the monitored app when your time budget is exceeded.</td></tr><tr><td>Notifications (<code>POST_NOTIFICATIONS</code>)</td><td>To show the small "Guilt Trip is on" notification while the app is running, a once-a-week "The verdict is in" notification, and as a fallback interruption if you have revoked the overlay permission.</td></tr><tr><td>Foreground service (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>)</td><td>To keep the app watching for foreground-app changes in real time.</td></tr><tr><td>Full-screen intent (<code>USE_FULL_SCREEN_INTENT</code>)</td><td>Used only as a fallback for the overlay when you have revoked overlay permission.</td></tr><tr><td>Run at startup (<code>RECEIVE_BOOT_COMPLETED</code>)</td><td>To turn monitoring back on after your phone restarts, only if you left Guilt Trip switched on.</td></tr><tr><td>Ignore battery optimizations (<code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>)</td><td>Optional. Only requested when you actively tap "Let Guilt Trip run in the background" on the in-app "Make reliable" screen, which appears only after the app detects that your device has put it to sleep. Never requested during onboarding.</td></tr><tr><td>Internet and network state (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>), keep awake (<code>WAKE_LOCK</code>), install referrer (<code>BIND_GET_INSTALL_REFERRER_SERVICE</code>)</td><td>Added by Google Firebase, only to send the optional usage events and crash reports in section 1 when your choice allows it, and to know whether the app was installed from a shared link. Guilt Trip itself sends nothing else over the network. These permissions need no approval from you.</td></tr></table>
+<p>The app does <em>not</em> request:</p>
+<ul><li>The <code>QUERY_ALL_PACKAGES</code> permission (we cannot scan your full app list)</li><li>The <code>BIND_ACCESSIBILITY_SERVICE</code> permission (we do not use Android accessibility APIs)</li><li>Location, contacts, camera, microphone, calendar, storage, or any permission not listed above</li></ul>
+<hr>
+<h2>5. Usage stats: Google Firebase and your choice</h2>
+<p><strong>Why.</strong> Usage stats show us which parts of Guilt Trip work and where people get stuck or the app breaks, so we can fix and improve it. We do not use them for advertising, we do not sell them, and the app has no ads.</p>
+<p><strong>Your choice.</strong> After setup, Guilt Trip asks once: "Your privacy, your call", with <strong>Accept</strong> and <strong>Reject</strong>. You can change your answer any time in <strong>Settings › Privacy › Share usage stats</strong>.</p>
+<ul><li><strong>In the European Union, the European Economic Area (Iceland, Liechtenstein, Norway), the United Kingdom and Switzerland,</strong> usage stats and crash reports are <strong>off until you tap Accept</strong>. Our legal basis is your consent, which you can withdraw at any time with the same switch.</li><li><strong>Everywhere else,</strong> they are <strong>on by default</strong> and you can turn them off with Reject or the switch. Our legal basis is our legitimate interest in keeping the app working and improving it.</li><li>The app decides which applies from your SIM card's country (or, without a SIM, the mobile network's country). It does not use your location, your language setting or any location permission. If it cannot tell, for example on a phone or tablet without a SIM, it treats you as needing consent.</li></ul>
+<p><strong>When it is off,</strong> the app sends no usage events or crash reports, and deletes any crash report recorded on the phone before it was sent, so nothing recorded while it was off is sent later. <strong>When you turn it off,</strong> the app also resets the random app ID and deletes the Firebase installation ID on your phone, so anything sent later (if you turn it on again) cannot be linked to what was sent before.</p>
+<p><strong>Who receives the data.</strong> Google LLC (and Google Ireland Ltd for users in the EU, EEA, UK and Switzerland), which runs Firebase for us as a data processor under the <a href="https://marketingplatform.google.com/about/analytics/terms/us/">Google Analytics Terms</a> and the <a href="https://firebase.google.com/terms">Firebase terms</a>. We have turned off Google's data-sharing settings, Google signals and ad personalisation, so Google does not use this data for its own products or for ads. Google may process the data on servers outside your country, including in the United States, under its standard data-protection safeguards. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data</a> and <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</p>
+<p><strong>Anything else?</strong> We do not share data with anyone else. If you share your verdict card, you choose where it goes (section 3a); we never receive it. No advertising networks and no payment processors are integrated in this version of the app.</p>
+<hr>
+<h2>6. Children</h2>
+<p>Guilt Trip is intended for users 18 years and older. It is not designed for or directed at children under 13. We do not knowingly collect personal information from children. The only data that leaves the app is the optional, anonymous usage stats in section 1, which carry no name, contact details or account.</p>
+<p>If you believe a child has installed the app, turning off Settings › Privacy › Share usage stats and uninstalling the app is sufficient.</p>
+<hr>
+<h2>7. Data retention and deletion</h2>
+<p><strong>On your device:</strong> your settings and history stay until you uninstall the app or clear its data through Android's Settings; both remove everything the app has stored.</p>
+<p><strong>Usage stats:</strong> Google Analytics keeps usage events for 14 months, then deletes them. Firebase Crashlytics keeps crash reports for 90 days. To stop sending, turn off <strong>Settings › Privacy › Share usage stats</strong>, which also resets the random app IDs. Because the stats carry no name, email or account, we cannot tell which ones are yours; after the reset they cannot be linked to you, and they are deleted when the periods above run out. Questions or requests: email us (section 10).</p>
+<hr>
+<h2>8. Security</h2>
+<p>Usage events and crash reports are encrypted in transit (TLS). Everything else stays on your device, protected by the standard Android app sandbox. We do not run our own servers.</p>
+<hr>
+<h2>9. Changes to this policy</h2>
+<p>If we materially change how the app handles data, for example by adding another third-party service, we will update this policy and change the "Last updated" date above. The updated policy will be available in the app and on this page.</p>
+<p>If you continue to use the app after such a change, you are agreeing to the updated terms. If you disagree, you can uninstall the app at any time.</p>
+<hr>
+<h2>10. Contact</h2>
+<p>If you have questions about this privacy policy, please contact:</p>
+<p><strong>AppFunTopia</strong> Email: <a href="mailto:appfuntopia@gmail.com">appfuntopia@gmail.com</a> GitHub: <a href="https://github.com/AppFunTopia">github.com/AppFunTopia</a></p>
+<hr>
+<p><em>This policy was drafted to accurately reflect the behavior of the Guilt Trip Android app as of the effective date above. It should be read alongside the app's Data Safety declarations on the Google Play Store.</em></p>
 </body>
 </html>
